@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html>
+   <head>
+      <meta charset="utf-8">
+      <title>dashboard</title>
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      <!--Inter--> 
+      <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+      <!--bootstrap file-->   
+      <link rel="stylesheet" type="text/css"href="css/bootstrap.css">
+      <link rel="stylesheet" type="text/css" href="https://unicons.iconscout.com/release/v3.0.6/css/line.css">
+      <!--custom css--> 
+      <link rel="stylesheet"type="text/css"href="css/style.css">
+      <!-- <link rel="stylesheet"type="text/css"href="css/all.min.css"> -->
+   </head>
+   <body>
+      <aside class="sidebar" id="show-side-navigation1">
+         <i class="uil-bars close-aside" data-close="show-side-navigation1"></i>
+         <div class="sidebar-header py-4">
+            <img class="ms-5" class="rounded-pill img-fluid" src="images/Favicon.png" alt="logo">
+         </div>
+         <ul class="categories list-unstyled">
+            <li class="has-dropdown line">
+               <img class="ms-3" src="images/True.png"><a href="#"> Dashboard</a>
+            </li>
+            <li class="has-dropdown link">
+               <img class="ms-3" src="images/Union.png"><a href="#"> Stork Store</a>
+               <ul class="sidebar-dropdown list-unstyled">
+                  <li><a href="#">Home</a></li>
+                  <li><a href="#">About</a></li>
+                  <li><a href="#">Contact</a></li>
+               </ul>
+            </li>
+            <li class="has-dropdown">
+               <img class="ms-3" src="images/Products.png"><a href="#">Products</a>
+            </li>
+            <li class="has-dropdown">
+               <img class="ms-3" src="images/Frame.png"><a href="#"> Digital Catalogs</a>
+            </li>
+            <li class="has-dropdown">
+               <img class="ms-3" src="images/24px.png"><a href="#"> Stork Market</a>
+            </li>
+         </ul>
+         <div class="footer">
+            <img src="images/setting-min.png">
+            <span>Settings</span>
+         </div>
+      </aside>
+      <section id="wrapper">
+         <nav class="navbar navbar-expand-lg ">
+            <div class="navbar-header  ">
+               <div class="logo">
+                  <div class="d-flex align-items-center">
+                     <a class="nav-link" href="#">
+                     <img data-show="show-side-navigation1" src="images/menu.png" class="uil-bars show-side-btn">
+                     </a>
+                     <h4>Dashboard</h4>
+                  </div>
+                  <img src="images/half-moon.png" id="button" onclick="toggleTheme()">
+               </div>
+               <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#toggle-navbar" aria-controls="toggle-navbar" aria-expanded="false" aria-label="Toggle navigation"> 
+               <img src="images/Mask.png">
+               </button>
+            </div>
+            <div class="collapse navbar-collapse" id="toggle-navbar">
+               <ul class="navbar-nav d-flex align-items-center ms-auto">
+                  <li class="nav-item">
+                     <a class="nav-link" href="#"><img src="images/Inbox.png"></a>
+                  </li>
+                  <li class="nav-item">
+                     <a class="nav-link" href="#"><img src="images/Notification.png"></a>
+                  </li>
+                  <li>
+                     <img class="mask" src="images/Mask.png">
+                  </li>
+                  <li class="nav-item dropdown">
+                     <a class="nav-link dropdown-toggle mt-3 user" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                     Happy User
+                     </a>
+                     <p class="ms-2 mt-2 loggy">Loggy Fog</p>
+                     <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                        <li>
+                           <a class="dropdown-item" href="#">My account</a>
+                        </li>
+                        <li><a class="dropdown-item" href="#">My inbox</a>
+                        </li>
+                        <li><a class="dropdown-item" href="#">Help</a>
+                        </li>
+                        <li>
+                           <hr class="dropdown-divider">
+                        </li>
+                        <li><a class="dropdown-item" href="#">Log out</a></li>
+                     </ul>
+                  </li>
+               </ul>
+            </div>
+         </nav>
+         <div class="card-section">
+            <div class="tab">
+               <button class="tablinks active" onclick="openCity(event, 'London')" id="defaultOpen">Last week</button>
+               <button class="tablinks" onclick="openCity(event, 'Paris')">Last month</button>
+               <button class="tablinks" onclick="openCity(event, 'Tokyo')">Last year</button>
+            </div>
+            <div id="London" class="tabcontent">
+               <div class="card-box-1">
+                  <div class="card-box p-3">
+                     <div class="box d-flex">
+                        <img class="img-fluid" src="images/frame4.png">
+                        <p>Number of sales</p>
+                     </div>
+                     <div>
+                        <h1>47</h1>
+                     </div>
+                  </div>
+                  <div class="card-box p-3">
+                     <div class="box d-flex ">
+                        <img class="img-fluid" src="images/frame3.png">
+                        <p>Total Revenue</p>
+                     </div>
+                     <div>
+                        <h1>$1 410</h1>
+                     </div>
+                  </div>
+                  <div class="card-box p-3">
+                     <div class="box d-flex ">
+                        <img class="img-fluid" src="images/frame2.png">
+                        <p>Net profit</p>
+                     </div>
+                     <div>
+                        <h1>$1 091</h1>
+                     </div>
+                  </div>
+                  <div class="card-box p-3">
+                     <div class="box d-flex ">
+                        <img class="img-fluid" src="images/frame1.png">
+                        <p>AOV</p>
+                     </div>
+                     <div>
+                        <h1>$124</h1>
+                     </div>
+                  </div>
+                  <div class="card-box p-3">
+                     <div class="box d-flex ">
+                        <img class="img-fluid" src="images/frame5.png">
+                        <p>Refunds</p>
+                     </div>
+                     <div>
+                        <h1>$6 296</h1>
+                     </div>
+                  </div>
+               </div>
+            </div>
+            <div id="Paris" class="tabcontent">
+               <div class="card-box-1">
+                  <div class="card-box p-3">
+                     <div class="box d-flex ">
+                        <img class="img-fluid" src="images/frame3.png">
+                        <p>Total Revenue</p>
+                     </div>
+                     <div>
+                        <h1>$1 410</h1>
+                     </div>
+                  </div>
+                  <div class="card-box p-3">
+                     <div class="box d-flex ">
+                        <img class="img-fluid" src="images/frame2.png">
+                        <p>Net profit</p>
+                     </div>
+                     <div>
+                        <h1>$1 091</h1>
+                     </div>
+                  </div>
+                  <div class="card-box p-3">
+                     <div class="box d-flex ">
+                        <img class="img-fluid" src="images/frame4.png">
+                        <p>Number of sales</p>
+                     </div>
+                     <div>
+                        <h1>47</h1>
+                     </div>
+                  </div>
+                  <div class="card-box p-3">
+                     <div class="box d-flex ">
+                        <img class="img-fluid" src="images/frame1.png">
+                        <p>AOV</p>
+                     </div>
+                     <div>
+                        <h1>$124</h1>
+                     </div>
+                  </div>
+                  <div class="card-box p-3">
+                     <div class="box d-flex ">
+                        <img class="img-fluid" src="images/frame5.png">
+                        <p>Refunds</p>
+                     </div>
+                     <div>
+                        <h1>$6 296</h1>
+                     </div>
+                  </div>
+               </div>
+            </div>
+            <div id="Tokyo" class="tabcontent">
+               <div class="card-box-1">
+                  <div class="card-box p-3">
+                     <div class="box d-flex ">
+                        <img class="img-fluid" src="images/frame4.png">
+                        <p>Number of sales</p>
+                     </div>
+                     <div>
+                        <h1>47</h1>
+                     </div>
+                  </div>
+                  <div class="card-box p-3">
+                     <div class="box d-flex ">
+                        <img class="img-fluid" src="images/frame3.png">
+                        <p>Total Revenue</p>
+                     </div>
+                     <div>
+                        <h1>$1 410</h1>
+                     </div>
+                  </div>
+                  <div class="card-box p-3">
+                     <div class="box d-flex ">
+                        <img class="img-fluid" src="images/frame1.png">
+                        <p>AOV</p>
+                     </div>
+                     <div>
+                        <h1>$124</h1>
+                     </div>
+                  </div>
+                  <div class="card-box p-3">
+                     <div class="box d-flex ">
+                        <img class="img-fluid" src="images/frame5.png">
+                        <p>Refunds</p>
+                     </div>
+                     <div>
+                        <h1>$6 296</h1>
+                     </div>
+                  </div>
+                  <div class="card-box p-3">
+                     <div class="box d-flex ">
+                        <img class="img-fluid" src="images/frame2.png">
+                        <p>Net profit</p>
+                     </div>
+                     <div>
+                        <h1>$1 091</h1>
+                     </div>
+                  </div>
+               </div>
+            </div>
+         </div>
+         <div class="chart">
+            <h6>sale report</h6>
+            <canvas id="canvas"></canvas>
+         </div>
+      </section>
+      <script src="js/jquery.js"></script>
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/3.5.1/chart.min.js" integrity="sha512-Wt1bJGtlnMtGP0dqNFH1xlkLBNpEodaiQ8ZN5JLA5wpc1sUlk/O5uuOMNgvzddzkpvZ9GLyYNa8w2s7rqiTk5Q==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+      <script src="js/bootstrap.js"></script>
+      <script src="js/custom.js"></script>
+   </body>
+</html>
